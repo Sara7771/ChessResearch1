@@ -1,4 +1,4 @@
-# activechess — active game design for studying how a chess agent thinks
+# activechess — active game design studying how a chess agent thinks
 
 > Given a black box that plays chess, which positions should you show it to find out,
 > as fast as possible, *how it decides*?  This repo answers that question with a
